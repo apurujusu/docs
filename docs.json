@@ -44,10 +44,10 @@
           {
             "group": "Tools",
             "pages": [
+              "jusulicious/tools/timeline",
               "jusulicious/tools/layers",
               "jusulicious/tools/layout",
-              "jusulicious/tools/text",
-              "jusulicious/tools/timeline"
+              "jusulicious/tools/text"
             ]
           }
         ]

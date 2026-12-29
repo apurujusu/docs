@@ -19,17 +19,18 @@ Click **Presets** inside the JusuText tray to browse, search, and save reusable 
 
 - **Save Preset**: Select a layer with JusuText configured, click **Save Preset**, give it a name, and save it as a `.jusutext` file.
 - **Apply Preset**: Click any saved preset to apply it to your selected text layers.
-- **Stack Preset (`Alt+Click`)**: Hold `Alt` (Windows) or `Option` (macOS) while clicking a preset to stack a new JusuText instance on top of existing animators instead of replacing them.
+- **Stack Preset (`Cmd+Click` / `Ctrl+Click`)**: Hold `Cmd` (macOS) or `Ctrl` (Windows) while clicking a preset to stack a new JusuText instance on top of existing animators instead of replacing them.
 - **Search**: Click the search icon in the Presets view to filter presets by name.
 - **Share Presets**: Presets are stored as standalone `.jusutext` files in `Documents/JusuLabs/Jusulicious/JusuTextPresets` and are automatically included in workspace backups.
 
 ## Split Text
 
-Breaks selected text layers into individual layers while preserving exact visual placement, font styling, and timeline bounds (including time-reversed layers).
+Breaks selected text layers into individual layers while preserving exact visual placement, font styling, timeline bounds (including time-reversed layers), and active JusuText stagger delay timing.
 
 - **CHR (Split by Character)**: Creates one text layer per character.
 - **WRD (Split by Word)**: Creates one text layer per word.
 - **LNS (Split by Line)**: Creates one text layer per line.
+- **`Cmd+Click` (macOS) / `Ctrl+Click` (Windows)**: Keeps the original **Shared Pivot** on all split layers instead of centering each piece's anchor point.
 
 ## Paragraph
 

@@ -14,7 +14,7 @@ Moves the anchor point of selected layers to any of 9 positions (Top-Left, Top-C
 - **Right-Click Option**: Toggle **Based on Comp** to make Comp mode the default behavior without holding a modifier key.
 
 <Note>
-  Anchor Point safely skips Camera, Light, and Audio-only layers, works properly with Separated Dimensions, and handles 0% scale layers without throwing position offsets.
+  Anchor Point safely skips Camera, Light, and Audio-only layers, works across mixed 2D and 3D parenting chains without unparenting, preserves keyframe eases and separated dimensions, protects expression-locked anchor points, and handles 0% scale layers without drifting.
 </Note>
 
 ## Align
@@ -31,8 +31,9 @@ Aligns selected layers horizontally (**Left**, **Horizontal Center**, **Right**)
 
 ## Distribute
 
-Evenly spaces **3 or more** selected layers or shape groups either **Horizontally** or **Vertically**.
+Evenly spaces **3 or more** selected layers or shape groups either **Horizontally** or **Vertically**, without unparenting mixed 2D or 3D hierarchies.
 
-- Select at least 3 layers (or 3 shape groups inside a shape layer) and click **Distribute Horizontally** or **Distribute Vertically**.
+- **Normal Click (Equal Spacing)**: Distributes equal visual gaps between the bounding boxes of variable-width or variable-height layers and shape groups.
+- **`Cmd+Click` (macOS) / `Ctrl+Click` (Windows)**: Distributes by **Centers** instead of equal gaps.
 - Keeps the outermost two items fixed in place and spaces all items between them evenly.
 - Supports `1x1` (click to open popover), `2x1` wide, and `1x2` tall tile sizes.
