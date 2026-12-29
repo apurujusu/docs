@@ -1,0 +1,44 @@
+---
+title: "Timeline Tools"
+description: "Reverse, duplicate, and align keyframes, stagger layers, reverse stacking order, and split comps by markers."
+---
+
+## Keyframe Actions
+
+Combines three everyday keyframe operations into one compact tile (`1x1` popover or `2x1` wide):
+
+- **Reverse Keyframes**: Flips the timing of 2 or more selected keyframes while keeping each keyframe's eased tangents intact.
+- **Duplicate Keyframes**: Copies selected keyframes to the Current Time Indicator (CTI) and selects only the newly created keyframes.
+- **Duplicate & Reverse**: Duplicates selected keyframes to the CTI in reversed order.
+
+<Tip>
+  Hold `Cmd` (macOS) or `Ctrl` (Windows) while clicking **Duplicate** or **Duplicate & Reverse** to paste keyframes **Before CTI** (ending at the playhead instead of starting at it). You can also right-click the tile and enable **Paste Before Playhead** as your default.
+</Tip>
+
+## Align Keyframes
+
+Moves selected keyframes cleanly without breaking easing curves:
+
+- **Align Left**: Shifts selected keyframes so the earliest keyframe starts at the CTI.
+- **Align Right**: Shifts selected keyframes so the latest keyframe ends at the CTI.
+- **Shift to In-Point**: Moves selected keyframes to the layer's visual in-point.
+- **Shift to Out-Point**: Moves selected keyframes to the layer's visual out-point.
+
+## Stagger Layers
+
+Opens the **Stagger** pushover tray to offset selected layers in time.
+
+- **Frame Step**: Click `-` / `+` to step by `1` frame (hold `Shift` for `5` frames), drag horizontally on the number pill to scrub (hold `Alt` for `0.5x` fine control, `Shift` for `5x` coarse control), or click the number to type an exact frame count.
+- **Order**: Choose **Top to Bottom**, **Bottom to Top**, or **Random Order**.
+- **Repeatable Apply**: Clicking **Stagger** applies the offset and keeps the tray open so you can re-roll Random Order or tweak spacing immediately.
+
+## Reverse Layer Order
+
+Reverses the vertical stacking order of 2 or more selected layers in the timeline while preserving their timing, expressions, and properties.
+
+## Split Comp by Marker
+
+Splits your selected layer based on **Composition Markers that have a duration** (markers dragged out to span a range).
+
+- Creates trimmed slices matching each duration marker's start and end times.
+- Respects time-reversed layers (`stretch < 0`) so in/out bounds stay accurate.

@@ -1,0 +1,41 @@
+---
+title: "Troubleshooting"
+description: "Quick fixes for common After Effects permissions, panel caching, and platform quirks."
+---
+
+<AccordionGroup>
+  <Accordion title="Actions fail with a Script File Access or AE error">
+    After Effects blocks extensions from reading or writing temporary files until scripting file access is enabled.
+
+    - **macOS**: **After Effects → Settings → Scripting & Expressions → Allow Scripts to Write Files and Access Network**
+    - **Windows**: **Edit → Preferences → Scripting & Expressions → Allow Scripts to Write Files and Access Network**
+
+    After enabling it, click **Recheck** on the Welcome screen or reload the panel.
+  </Accordion>
+
+  <Accordion title="The panel looks outdated after updating or switching languages">
+    After Effects caches CEP panel HTML in memory across workspace switches. Close the Jusulicious panel completely (`X` on the panel tab) and reopen it from **Window → Extensions → Jusulicious**.
+  </Accordion>
+
+  <Accordion title="Clipboard Image asks about a temporary folder">
+    When your After Effects project has not been saved yet (`Untitled Project`), there is no project folder next to your `.aep` to store pasted images.
+
+    Jusulicious warns you before saving into your OS temp folder because temporary files can be cleared by the OS later. Save your `.aep` project first if you want pasted images stored permanently alongside your project.
+  </Accordion>
+
+  <Accordion title="Project Deadlines or Project Notes say to save the .aep first">
+    Project-scoped Deadlines, Project Notes, and Project Uptime tie their data to the saved `.aep` file path. Save your project once, and those tiles will automatically track it whenever you reopen that file.
+  </Accordion>
+
+  <Accordion title="Where are my settings and JusuText presets stored?">
+    - **macOS Settings & Layouts**: `~/Library/Application Support/JusuLabs/Jusulicious`
+    - **Windows Settings & Layouts**: `%APPDATA%\JusuLabs\Jusulicious`
+    - **JusuText Presets**: `Documents/JusuLabs/Jusulicious/JusuTextPresets`
+
+    You can also open this folder directly from **Settings → Backup & Restore → Open Data Folder**.
+  </Accordion>
+
+  <Accordion title="Panel feels too large or too small on a high-DPI monitor">
+    Open **Settings → Display Size** and switch between **More Space (`0.8x`)**, **Default (`1.0x`)**, and **Larger Text (`1.2x`)**. All popovers, drag handles, and the color picker automatically calibrate to your chosen scale on both macOS and Windows.
+  </Accordion>
+</AccordionGroup>

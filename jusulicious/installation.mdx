@@ -1,0 +1,48 @@
+---
+title: "Installation"
+description: "Install Jusulicious in After Effects and complete first-time setup in under two minutes."
+---
+
+<Steps>
+  <Step title="Install the ZXP package">
+    Download and install the Jusulicious `.zxp` file using either **ZXP/UXP Installer** (aescripts) or **Anastasiy's Extension Manager**.
+
+    Drag and drop the `.zxp` file into the installer and wait for the confirmation message.
+  </Step>
+  <Step title="Enable Script File Access in After Effects">
+    Open Adobe After Effects, then open your preferences:
+
+    <Tabs>
+      <Tab title="macOS">
+        Go to **After Effects → Settings → Scripting & Expressions** and check **Allow Scripts to Write Files and Access Network**.
+      </Tab>
+      <Tab title="Windows">
+        Go to **Edit → Preferences → Scripting & Expressions** and check **Allow Scripts to Write Files and Access Network**.
+      </Tab>
+    </Tabs>
+
+    <Warning>
+      This permission is required for JusuText presets, Trim Composition, Clipboard Image, and saving panel data. If it is turned off, Jusulicious will prompt you on launch with a quick Recheck button.
+    </Warning>
+  </Step>
+  <Step title="Open the Jusulicious panel">
+    Restart After Effects if it was already running during installation.
+
+    In the top menu bar, go to **Window → Extensions → Jusulicious**, then dock the panel anywhere in your workspace.
+  </Step>
+  <Step title="Pick your language and run the Quick Guide">
+    On your first launch, the Welcome screen lets you pick your preferred language right under the Jusulicious logo (**English**, **日本語**, **简体中文**, or **한국어**).
+
+    Click **Let's Go** to follow the short interactive spotlight guide showing how to right-click, customize your layout, and add tiles. You can replay this guide anytime from **Settings → Quick Guide**.
+  </Step>
+</Steps>
+
+## Where Your Data Is Stored
+
+Jusulicious stores your layouts, settings, custom tile configurations, and JusuText presets locally on your machine so updating the extension never wipes your setup:
+
+- **macOS**: `~/Library/Application Support/JusuLabs/Jusulicious`
+- **Windows**: `%APPDATA%\JusuLabs\Jusulicious`
+- **JusuText Presets**: `Documents/JusuLabs/Jusulicious/JusuTextPresets`
+
+You can jump straight to your data folder anytime from **Settings → Backup & Restore → Open Data Folder**.

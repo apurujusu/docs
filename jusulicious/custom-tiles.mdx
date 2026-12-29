@@ -1,0 +1,52 @@
+---
+title: "Custom Tiles"
+description: "Turn your own scripts, animation presets, expressions, and installed effects into one-click bento buttons."
+---
+
+Custom Tiles let you extend Jusulicious with your personal library of scripts, presets, expressions, and plugins. You can add as many of each Custom Tile type as you want from **Customize Layout → + Add → Custom**.
+
+Every Custom Tile supports either a **Text label** (auto-fitted so it never clips) or a **Custom SVG/Image icon**, configured in the Custom Tile tray.
+
+## Custom Script
+
+Runs any external `.jsx` or `.jsxbin` script file from disk in one click.
+
+1. Add a **Custom Script** tile and click it (or right-click → **Edit Script Tile**).
+2. Give the tile a name or custom icon.
+3. Click **Browse** to select your `.jsx` or `.jsxbin` file and click **Save**.
+
+## Custom Preset
+
+Applies any After Effects animation preset (`.ffx`) directly to your selected layers.
+
+1. Add a **Custom Preset** tile and open its editor.
+2. Click **Browse** to pick your `.ffx` file, name the tile, and click **Save**.
+3. Select one or more layers in AE and click the tile to apply the preset.
+
+## Custom Scriptlet
+
+Runs an inline ExtendScript snippet directly without needing a separate `.jsx` file on disk.
+
+- Great for short one-liners or personal automation snippets.
+- Click the maximize button in the code editor for more room while writing code, then click **Save**.
+- Right-click the tile anytime and choose **Edit Scriptlet** to update the code.
+
+## Custom Expression
+
+Applies a saved expression directly to all currently selected properties in After Effects (such as `wiggle(2, 30)` or `loopOut("cycle")`).
+
+1. Add a **Custom Expression** tile and enter your expression code.
+2. Select any expression-capable properties in your timeline and click the tile to apply it in one undo step.
+
+## Custom Effect
+
+Applies any installed native or third-party After Effects effect plugin in a single click.
+
+1. Add a **Custom Effect** tile and open its editor.
+2. Jusulicious loads your full list of installed After Effects effects.
+3. Use the search bar to filter by effect name or category, click the effect you want, optionally rename the tile, and click **Save**.
+4. Select one or more layers in After Effects and click the tile to apply the effect immediately.
+
+<Tip>
+  Right-click any Custom Tile at any time to edit its target file, code, effect, label, or icon.
+</Tip>

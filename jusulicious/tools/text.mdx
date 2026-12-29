@@ -1,0 +1,41 @@
+---
+title: "Text Tools"
+description: "Animate typography fast with JusuText, split text into layers, and align paragraphs in one click."
+---
+
+## JusuText
+
+**JusuText** is Jusulicious's dedicated text animation engine and preset manager. Clicking the **JusuText** tile opens the bottom pushover tray with direct controls and your saved preset library.
+
+### Applying & Controlling JusuText
+
+- **Add (`+`)**: Applies the JusuText text animator to your selected text layers. If no JusuText layer is selected yet, picking an order mode pre-selects that mode for the next animator you apply.
+- **Order Modes (`CHR` / `NSP` / `WRD` / `LNS`)**: Switch between **Characters**, **Characters Excluding Spaces**, **Words**, and **Lines**. When a JusuText layer is selected, clicking an order mode updates it immediately and closes the tray.
+- **Delete (Trash icon)**: Cleanly removes JusuText animators from selected text layers.
+
+### JusuText Presets (`.jusutext`)
+
+Click **Presets** inside the JusuText tray to browse, search, and save reusable text animation setups:
+
+- **Save Preset**: Select a layer with JusuText configured, click **Save Preset**, give it a name, and save it as a `.jusutext` file.
+- **Apply Preset**: Click any saved preset to apply it to your selected text layers.
+- **Stack Preset (`Alt+Click`)**: Hold `Alt` (Windows) or `Option` (macOS) while clicking a preset to stack a new JusuText instance on top of existing animators instead of replacing them.
+- **Search**: Click the search icon in the Presets view to filter presets by name.
+- **Share Presets**: Presets are stored as standalone `.jusutext` files in `Documents/JusuLabs/Jusulicious/JusuTextPresets` and are automatically included in workspace backups.
+
+## Split Text
+
+Breaks selected text layers into individual layers while preserving exact visual placement, font styling, and timeline bounds (including time-reversed layers).
+
+- **CHR (Split by Character)**: Creates one text layer per character.
+- **WRD (Split by Word)**: Creates one text layer per word.
+- **LNS (Split by Line)**: Creates one text layer per line.
+
+## Paragraph
+
+Sets text paragraph alignment on one or more selected text layers in a single click:
+
+- **Left**, **Center**, **Right**
+- **Justify Left**, **Justify Center**, **Justify Right**, **Justify Full**
+
+Available as a `1x1` popover tile, `2x2` full grid, or full-width inline bar.

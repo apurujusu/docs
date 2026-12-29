@@ -1,0 +1,69 @@
+---
+title: "Layers & Comp Tools"
+description: "Create layers, rig paths and sliders, import SVGs, paste clipboard images, trim comps, duplicate comps, and organize projects."
+---
+
+## Add Layer
+
+Quickly add **Null**, **Shape**, **Text**, **Solid**, **Adjustment**, **Camera**, or **Light** layers. When layers are selected, the new layer inherits their visual in/out timing and placement automatically.
+
+### Smart Null Options
+
+Right-click the **Add Null** button (or the Add Layer tile) to configure how Nulls attach to selected layers:
+
+- **Preserve Parent**: Keeps the existing parent hierarchy intact when parenting selected layers to the new Null. Hold `Cmd` / `Ctrl` while clicking Add Null to temporarily flip this setting.
+- **Normalize Values**: Resets scale and rotation cleanly on the newly created Null.
+- **Null per Layer**: Creates one dedicated Null for each selected layer instead of a single shared Null.
+
+### Quick Solid Color
+
+Click **Add Solid** to open the **Add Solid** tray with one-click **White (`#FFFFFF`)**, **Black (`#000000`)**, and **Custom** color picker options.
+
+## Create Nulls from Path
+
+Select one or more path properties (mask paths or shape paths) and click **Create Nulls from Path** to generate linked Null controllers following each vertex, respecting layer transforms and time-reversed bounds.
+
+## Create Slider Link
+
+Select one or more numeric properties and click **Create Slider Link** to create a Slider Control effect and bind the selected properties to it automatically.
+
+## Import SVG
+
+Converts vector SVG graphics directly into native After Effects Shape Layers with fills, strokes, gradients, and groups preserved:
+
+- **Import from Clipboard**: Paste copied SVG code directly from Figma, Illustrator, or a browser.
+- **Import from File**: Browse and pick any `.svg` file from disk.
+
+## Clipboard Image
+
+Move images between your OS clipboard and After Effects without manual exporting or saving:
+
+- **Click (Paste)**: Pastes the current image on your clipboard directly into your active composition. If your project is unsaved, Jusulicious asks before saving the pasted image to a temp folder.
+- **`Alt+Click` (Copy)** or **Copy Button**: Copies the active composition frame (or selected layer) to your clipboard at crisp full resolution, even if your AE viewport is set to Half or Quarter resolution.
+
+## Trim Composition
+
+Crops your active composition's bounding box tightly around visible pixels:
+
+- **Normal Click**: Analyzes and trims based on the **Work Area**.
+- **`Shift+Click`**: Analyzes and trims across **All Frames** of the composition.
+- Static compositions skip frame scanning and trim instantly; animated compositions show a live progress tray with a **Cancel** button.
+
+## Composition Duplicator
+
+Opens the **Duplicate Comp** tray to deep-duplicate a composition (including its nested precomps) with smart renaming:
+
+- **Increment**: Automatically bumps trailing numbers while preserving zero padding (for example, `Shot_09` becomes `Shot_10`, or `Comp` becomes `Comp 2`).
+- **Add**: Adds a custom prefix and/or suffix to the duplicated comp name.
+- **Replace**: Performs a case-insensitive find-and-replace on the comp name.
+
+## Un-Precompose
+
+Extracts all layers inside a single selected precomp back into the parent composition, preserving timing, transforms, parenting, and reversed child layers.
+
+## Organize Project
+
+Sorts all items in your After Effects Project panel into clean folders (`_Main_Comps`, `_Precomps`, `_Solids`, `_Images`, `_Vectors`, `_Video`, `_Audio`, `_3D_Models`, `_PSD_Assets`, `_Imported_Assets`).
+
+- Automatically detects image sequences and routes them into `_Video`.
+- Customize any folder name in **Settings → Organize**.

@@ -1,0 +1,38 @@
+---
+title: "Layout Tools"
+description: "Position anchor points, align layers or shape groups, and distribute evenly across your composition."
+---
+
+Layout tools handle spatial positioning in your active composition without disturbing existing animations, parenting, or separated dimensions.
+
+## Anchor Point
+
+Moves the anchor point of selected layers to any of 9 positions (Top-Left, Top-Center, Top-Right, Middle-Left, Center, Middle-Right, Bottom-Left, Bottom-Center, Bottom-Right) while keeping the layer visually in the exact same place.
+
+- **Normal Click**: Snaps the anchor point to the selected corner, edge, or center of each layer's visual bounds.
+- **`Cmd+Click` (macOS) / `Ctrl+Click` (Windows)**: Moves the anchor point relative to the **Composition** bounds instead of the layer bounds.
+- **Right-Click Option**: Toggle **Based on Comp** to make Comp mode the default behavior without holding a modifier key.
+
+<Note>
+  Anchor Point safely skips Camera, Light, and Audio-only layers, works properly with Separated Dimensions, and handles 0% scale layers without throwing position offsets.
+</Note>
+
+## Align
+
+Aligns selected layers horizontally (**Left**, **Horizontal Center**, **Right**) or vertically (**Top**, **Vertical Center**, **Bottom**).
+
+- **Default Mode**: Aligns to the **Composition** bounds.
+- **`Cmd+Click` (macOS) / `Ctrl+Click` (Windows)**: Aligns all selected layers to the **First Selected Layer**.
+- **Right-Click Options**:
+  - **Based on Comp**: Align to composition edges and center.
+  - **Align as Group**: Treat all selected layers as one combined bounding box when aligning to the composition.
+  - **Based on First**: Align every selected layer to the first layer you selected.
+  - **Ignore Repeater**: Calculate shape layer bounds without counting Shape Repeater copies.
+
+## Distribute
+
+Evenly spaces **3 or more** selected layers or shape groups either **Horizontally** or **Vertically**.
+
+- Select at least 3 layers (or 3 shape groups inside a shape layer) and click **Distribute Horizontally** or **Distribute Vertically**.
+- Keeps the outermost two items fixed in place and spaces all items between them evenly.
+- Supports `1x1` (click to open popover), `2x1` wide, and `1x2` tall tile sizes.

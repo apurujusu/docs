@@ -23,10 +23,33 @@
       },
       {
         "group": "Wavy",
-        "tag": "NEW",
         "pages": [
           "wavy-3-am",
           "version-history"
+        ],
+        "icon": "wave-sine"
+      },
+      {
+        "group": "Jusulicious",
+        "icon": "apple-whole",
+        "pages": [
+          "jusulicious/introduction",
+          "jusulicious/installation",
+          "jusulicious/customizing-your-dock",
+          "jusulicious/custom-tiles",
+          "jusulicious/settings-and-backups",
+          "jusulicious/shortcuts-and-modifiers",
+          "jusulicious/troubleshooting",
+          "jusulicious/widgets",
+          {
+            "group": "Tools",
+            "pages": [
+              "jusulicious/tools/layers",
+              "jusulicious/tools/layout",
+              "jusulicious/tools/text",
+              "jusulicious/tools/timeline"
+            ]
+          }
         ]
       }
     ]
